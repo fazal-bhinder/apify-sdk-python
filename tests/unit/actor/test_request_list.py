@@ -275,6 +275,7 @@ async def test_request_list_open_name() -> None:
         pytest.param('http://www.number.123.abc', id='http-with-subdomains-and-numbers'),
         pytest.param('http://many.dots.com', id='http-with-multiple-subdomains'),
         pytest.param('http://a.com', id='http-short-domain'),
+        pytest.param('https://m.facebook.com/page', id='https-with-one-character-subdomain'),
         pytest.param('http://www.something.com/somethignelse', id='http-with-path-no-extension'),
         pytest.param('http://www.something.com/somethignelse.txt', id='http-with-path-and-extension'),
         pytest.param('http://non-english-chars-áíéåü.com', id='http-with-non-english-chars'),
